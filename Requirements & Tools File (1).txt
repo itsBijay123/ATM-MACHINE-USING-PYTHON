@@ -1,0 +1,35 @@
+# 🧰 Project Requirements & Tools  
+### ATM Machine Python Project
+
+This file lists all the requirements, tools, environment details, and execution instructions for the ATM Machine program.
+
+---
+
+## ✅ 1. Software Requirements
+
+- **Python 3.6 or above**
+- Works on:
+  - Windows
+  - Linux
+  - macOS
+
+No external packages or libraries are needed for this project.
+
+---
+
+## 🛠 2. Tools Used
+
+- **Python IDLE** (default)
+- or any Python-compatible editor:
+  - VS Code
+  - PyCharm
+  - Jupyter Notebook
+  - Sublime Text
+  - Notepad++  
+
+---
+
+## 📦 3. Python Libraries Required
+
+This project uses only **built-in Python libraries**:
+
